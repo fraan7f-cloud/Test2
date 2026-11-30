@@ -1,0 +1,389 @@
+[
+ {
+  "id": "27df5288",
+  "src": "27df5288-VID-20261127-WA0199.mp4",
+  "title": "Talla anillo",
+  "cut": 44.57,
+  "cta": "Y cuando ya tengas su talla, ven a Centro Suizo a elegir el anillo perfecto.",
+  "headline": [
+   "Ven a",
+   "*Centro Suizo*",
+   "a elegir el anillo",
+   "^perfecto"
+  ],
+  "duration": 45.133333,
+  "beats": [
+   0.06,
+   3.9,
+   6.32,
+   8.94,
+   14.56,
+   18.667,
+   20.5,
+   22.34,
+   26.74,
+   30.54,
+   34.32,
+   37.14,
+   40.74
+  ],
+  "vo": {
+   "visitanos": 4.876,
+   "iquique": 11.053,
+   "end": 13.932
+  }
+ },
+ {
+  "id": "3af25f0e",
+  "src": "3af25f0e-VID-20261127-WA0208.mp4",
+  "title": "6 factores joya",
+  "cut": 46.621,
+  "cta": "¿Buscas una joya realmente especial? Ven a Centro Suizo y encuéntrala.",
+  "headline": [
+   "Ven a",
+   "*Centro Suizo*",
+   "por una joya",
+   "^realmente especial"
+  ],
+  "duration": 46.620998,
+  "beats": [
+   0.46,
+   4.68,
+   6.62,
+   8.52,
+   12.4,
+   14.8,
+   20.4,
+   26.1,
+   27.9,
+   31.58,
+   36.36,
+   38.14,
+   42.26
+  ],
+  "vo": {
+   "visitanos": 4.342,
+   "iquique": 11.088,
+   "end": 13.932
+  }
+ },
+ {
+  "id": "3dea573f",
+  "src": "3dea573f-VID-20261127-WA0198.mp4",
+  "title": "Diamante para siempre",
+  "cut": 53.356,
+  "cta": "Ven a Centro Suizo a encontrar el diamante de tu para siempre.",
+  "headline": [
+   "Ven a",
+   "*Centro Suizo*",
+   "por el diamante de tu",
+   "^para siempre"
+  ],
+  "duration": 53.356,
+  "beats": [
+   0.08,
+   2.58,
+   4.66,
+   6.84,
+   9.54,
+   11.36,
+   14.2,
+   18.88,
+   23.14,
+   27.6,
+   32.32,
+   34.22,
+   37.48,
+   40.38,
+   44.62,
+   49.88
+  ],
+  "vo": {
+   "visitanos": 4.18,
+   "iquique": 10.472,
+   "end": 13.375
+  }
+ },
+ {
+  "id": "55459e6a",
+  "src": "55459e6a-VID-20261127-WA0197.mp4",
+  "title": "Elegir anillo A",
+  "cut": 52.85,
+  "cta": "Ven a Centro Suizo y te ayudamos a elegir el anillo ideal, sin pagar de más.",
+  "headline": [
+   "Ven a",
+   "*Centro Suizo*",
+   "y elige el anillo",
+   "^ideal"
+  ],
+  "duration": 62.368005,
+  "beats": [
+   0.12,
+   4.16,
+   9.44,
+   14.58,
+   16.74,
+   19.28,
+   20.9,
+   25.06,
+   30.5,
+   37.32,
+   42.1,
+   45.56,
+   50.08
+  ],
+  "vo": {
+   "visitanos": 5.944,
+   "iquique": 12.585,
+   "end": 15.604
+  }
+ },
+ {
+  "id": "60113a0a",
+  "src": "60113a0a-VID-20261127-WA0195.mp4",
+  "title": "Elegir anillo B",
+  "cut": 52.85,
+  "cta": "Ven a Centro Suizo y encuentra el anillo con el que empieza su historia.",
+  "headline": [
+   "Ven a",
+   "*Centro Suizo*",
+   "donde empieza",
+   "^su historia"
+  ],
+  "duration": 58.886009,
+  "beats": [
+   0.12,
+   4.16,
+   9.44,
+   14.58,
+   16.74,
+   19.28,
+   20.92,
+   25.06,
+   30.5,
+   37.32,
+   42.1,
+   45.56,
+   50.08
+  ],
+  "vo": {
+   "visitanos": 4.423,
+   "iquique": 11.413,
+   "end": 14.536
+  }
+ },
+ {
+  "id": "66a091ed",
+  "src": "66a091ed-VID-20261127-WA0202.mp4",
+  "title": "Por qué un anillo",
+  "cut": 55.11,
+  "cta": "Ven a Centro Suizo y encuentra el anillo que selle su promesa.",
+  "headline": [
+   "Ven a",
+   "*Centro Suizo*",
+   "por el anillo que sella",
+   "^su promesa"
+  ],
+  "duration": 55.702,
+  "beats": [
+   0.06,
+   4.54,
+   11.64,
+   13.66,
+   20.12,
+   24.54,
+   31.16,
+   36.48,
+   44.12,
+   51.32
+  ],
+  "vo": {
+   "visitanos": 4.098,
+   "iquique": 10.147,
+   "end": 12.957
+  }
+ },
+ {
+  "id": "90168313",
+  "src": "90168313-VID-20261127-WA0210.mp4",
+  "title": "Forma diamante",
+  "cut": 56.33,
+  "cta": "Ven a Centro Suizo y descubre en persona la forma que va contigo.",
+  "headline": [
+   "Ven a",
+   "*Centro Suizo*",
+   "y descubre la forma",
+   "^que va contigo"
+  ],
+  "duration": 56.9,
+  "beats": [
+   0.1,
+   3.9,
+   8.08,
+   9.9,
+   14.24,
+   17.64,
+   19.36,
+   21.44,
+   24.52,
+   26.14,
+   29.68,
+   31.68,
+   33.48,
+   36.22,
+   38.12,
+   41.1,
+   43.1,
+   46.78,
+   50.08
+  ],
+  "vo": {
+   "visitanos": 4.632,
+   "iquique": 10.995,
+   "end": 13.886
+  }
+ },
+ {
+  "id": "c23b583a",
+  "src": "c23b583a-VID-20261127-WA0211.mp4",
+  "title": "Elegir anillo C",
+  "cut": 56.9,
+  "cta": "Ven a Centro Suizo y elige su anillo con certificado, sin pagar de más.",
+  "headline": [
+   "Ven a",
+   "*Centro Suizo*",
+   "y elige su anillo",
+   "^con certificado"
+  ],
+  "duration": 61.0,
+  "beats": [
+   2.0,
+   6.04,
+   11.32,
+   16.46,
+   18.64,
+   21.18,
+   22.8,
+   26.94,
+   32.38,
+   39.2,
+   44.0,
+   46.88,
+   49.28,
+   52.62
+  ],
+  "vo": {
+   "visitanos": 4.644,
+   "iquique": 11.204,
+   "end": 14.257
+  }
+ },
+ {
+  "id": "e22c172c",
+  "src": "e22c172c-VID-20261127-WA0194.mp4",
+  "title": "Anillo oro 18K",
+  "cut": 55.2,
+  "delogo": true,
+  "cta": "Ven a Centro Suizo y encuentra tu anillo de oro de dieciocho quilates.",
+  "headline": [
+   "Ven a",
+   "*Centro Suizo*",
+   "por tu anillo de",
+   "^oro 18K"
+  ],
+  "duration": 56.541995,
+  "beats": [
+   0.08,
+   4.019,
+   6.56,
+   8.16,
+   11.44,
+   14.58,
+   18.9,
+   23.36,
+   27.04,
+   28.7,
+   31.18,
+   34.42,
+   36.58,
+   39.32,
+   42.8,
+   46.58,
+   48.9,
+   52.48
+  ],
+  "vo": {
+   "visitanos": 4.005,
+   "iquique": 10.054,
+   "end": 12.957
+  }
+ },
+ {
+  "id": "fba4991d",
+  "src": "fba4991d-VID-20261127-WA0201.mp4",
+  "title": "6 anillos relación",
+  "cut": 49.73,
+  "cta": "Sea cual sea el anillo que les toca, ven a Centro Suizo a elegirlo juntos.",
+  "headline": [
+   "Ven a",
+   "*Centro Suizo*",
+   "a elegirlo",
+   "^juntos"
+  ],
+  "duration": 50.582,
+  "beats": [
+   0.1,
+   6.62,
+   11.82,
+   13.48,
+   16.74,
+   20.58,
+   22.68,
+   24.42,
+   27.36,
+   29.16,
+   31.62,
+   33.28,
+   34.92,
+   40.2,
+   42.14,
+   45.96
+  ],
+  "vo": {
+   "visitanos": 4.481,
+   "iquique": 10.681,
+   "end": 13.7
+  }
+ },
+ {
+  "id": "d4d8798d",
+  "src": "d4d8798d-CentroSuizo_WhatsApp_v4.mp4",
+  "title": "Arrodilla (v5)",
+  "cut": 44.66,
+  "keepAudio": true,
+  "cta": null,
+  "headline": null,
+  "duration": 56.819002,
+  "beats": [
+   0.12,
+   4.62,
+   5.9,
+   7.133,
+   8.36,
+   10.333,
+   13.7,
+   18.66,
+   22.7,
+   28.26,
+   30.54,
+   33.633,
+   37.92,
+   41.46
+  ],
+  "vo": {
+   "visitanos": -0.0799999999999983,
+   "iquique": 6.760000000000005,
+   "end": 9.32
+  }
+ }
+]
